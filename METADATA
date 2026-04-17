@@ -13,7 +13,7 @@ third_party {
   }
   homepage: "https://github.com/KhronosGroup/OpenCL-CLHPP"
   identifier {
-    type: "Archive"
+    type: "Git"
     value: "https://github.com/KhronosGroup/OpenCL-CLHPP"
     version: "86ef4098a325053160bdf6d8624aa6cd7c1d1dde"
     primary_source: true
